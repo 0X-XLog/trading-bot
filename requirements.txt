@@ -1,0 +1,6 @@
+pandas>=2.0
+pandas-ta>=0.3.14b
+openai>=1.0
+apscheduler>=3.10
+mcp>=1.27
+python-dotenv>=1.0
